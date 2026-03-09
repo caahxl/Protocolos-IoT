@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolos de Comunicação IoT</title>
+
+    <link rel="icon" href="Imagens/icons8-internet-of-things-48.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .home {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .home:hover {
+            color: #ffc107;
+        }
+
+        .card {
+            transition: 0.3s;
+            border: none;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+        }
+
+        .section {
+            scroll-margin-top: 70px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="bg-dark text-white text-center p-3">
+        <h1 class="display-5">Protocolos IoT - Ana Sarah & Camilly</h1>
+    </header>
+
+    <nav class="bg-primary sticky-top shadow">
+        <div class="container py-3 text-center">
+            <a href="home.html" class="home">Home</a>
+            <a href="index.html" class="home">Protocolos</a>
+            <a href="referencias.html" class="home">Referências</a>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <section class="text-center mb-5">
+            <p class="lead mx-auto" style="max-width: 800px">
+                Este site tem como objetivo apresentar os principais protocolos
+                utilizados na Internet das Coisas (IoT), explicando suas características,
+                funcionamento e aplicações práticas.
+            </p>
+        </section>
+
+        <div class="row g-4" id="cards">
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-broadcast text-primary display-4"></i>
+                        <h5 class="mt-3">MQTT</h5>
+                        <p class="text-muted">Protocolo leve baseado em publicação/assinatura, ideal para redes
+                            instáveis.</p>
+                        <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#mqttModal">Saiba
+                            Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-globe text-success display-4"></i>
+                        <h5 class="mt-3">HTTP (IoT)</h5>
+                        <p class="text-muted">O padrão da web adaptado para APIs e dashboards de monitoramento IoT.</p>
+                        <button class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#httpModal">Saiba
+                            Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-bluetooth text-info display-4"></i>
+                        <h5 class="mt-3">Bluetooth e BLE</h5>
+                        <p class="text-muted">Focado no baixo consumo de energia para dispositivos vestíveis e sensores
+                            próximos.</p>
+                        <button class="btn btn-info text-white w-100" data-bs-toggle="modal"
+                            data-bs-target="#bleModal">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-diagram-3 text-warning display-4"></i>
+                        <h5 class="mt-3">Zigbee</h5>
+                        <p class="text-muted">Rede em malha (mesh) robusta para automação residencial e predial.</p>
+                        <button class="btn btn-warning text-white w-100" data-bs-toggle="modal"
+                            data-bs-target="#zigbeeModal">Saiba
+                            Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-reception-4 text-danger display-4"></i>
+                        <h5 class="mt-3">LoRaWAN</h5>
+                        <p class="text-muted">Comunicação de longuíssima distância com mínimo gasto de bateria.</p>
+                        <button class="btn btn-danger w-100" data-bs-toggle="modal" data-bs-target="#loraModal">Saiba
+                            Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow h-100 text-center">
+
+                    <div class="card-body">
+                        <i class="bi bi-sim text-secondary display-4"></i>
+                        <h5 class="mt-3">NB-IoT e LTE-M</h5>
+                        <p class="text-muted">Utiliza a infraestrutura de redes celulares para conectar milhares de
+                            dispositivos.</p>
+                        <button class="btn btn-secondary w-100" data-bs-toggle="modal"
+                            data-bs-target="#nbiotModal">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="mqttModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Protocolo MQTT</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <h5 class="text-primary">O que é?</h5>
+                    <p>É um protocolo de comunicação M2M (Machine-to-Machine) extremamente leve e eficiente, criado pela
+                        IBM na década de 90.
+                        Ele foi projetado especificamente para a Internet das Coisas (IoT), com o objetivo de conectar
+                        dispositivos
+                        com hardware limitado (sensores e microcontroladores) em redes que podem apresentar alta
+                        latência ou largura de banda reduzida.
+                    </p>
+
+                    <h5 class="text-primary">Como funciona?</h5>
+                    <p>O MQTT utiliza uma arquitetura do tipo <strong>Publish/Subscribe (Publicação/Assinatura)</strong>
+                        mediada por um servidor central chamado Broker.
+                    <ul>
+                        <li><strong>Broker:</strong> É o "cérebro" da rede. Ele recebe as mensagens dos publicadores e
+                            as encaminha para os assinantes corretos. </li>
+                        <li><strong>Publishers (Publicadores):</strong> Dispositivos que enviam dados <i>(ex: um sensor
+                                de temperatura).</i></li>
+                        <li><strong>Subscribers (Assinantes):</strong> Dispositivos que recebem dados <i>(ex: um display
+                                ou um aplicativo).</i></li>
+                        <li><strong>Tópicos:</strong> As mensagens são organizadas por caminhos de texto <i>(ex:
+                                casa/quarto/temperatura)</i>, permitindo que os dispositivos filtrem apenas o que
+                            desejam receber.</li>
+                    </ul>
+                    </p>
+
+                    <h5 class="text-primary">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> O protocolo funciona sobre a camada TCP/IP, o que permite alcance
+                            global pela Internet. Seu funcionamento depende apenas da conectividade da rede física, como
+                            Wi-Fi, Ethernet ou 4G/5G.</li>
+                        <li><strong>Consumo de energia:</strong> Muito baixo. As mensagens possuem cabeçalhos mínimos (a
+                            partir de 2 bytes) e a conexão pode permanecer aberta com pouco tráfego, tornando o
+                            protocolo ideal para dispositivos alimentados por bateria.</li>
+                        <li><strong>Taxa de transferência:</strong> Projetado para mensagens pequenas, como telemetria.
+                            Embora suporte cargas maiores, sua maior eficiência ocorre com dados leves.</li>
+                        <li><strong>Qualidade de Serviço (QoS):</strong> Possui três níveis: <strong>QoS 0</strong>
+                            (entrega no máximo uma vez, sem confirmação), <strong>QoS 1</strong> (entrega pelo menos uma
+                            vez, podendo duplicar) e <strong>QoS 2</strong> (entrega exatamente uma vez, mais seguro).
+                        </li>
+                    </ul>
+
+                    <h5 class="text-primary">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> leve, escalável e resistente a redes instáveis.</li>
+                        <li><strong>Desvantagens:</strong> sem criptografia nativa, depende do broker e QoS 2 aumenta a
+                            latência.</li>
+                    </ul>
+
+                    <h5 class="text-primary">Aplicações Reais</h5>
+                    <ol>
+                        <li><strong> Automação Residencial:</strong> lâmpadas, ar-condicionado e sensores conectados a
+                            hubs como Home Assistant via MQTT.</li>
+                        <li><strong> Indústria 4.0:</strong> monitoramento de motores para manutenção preditiva com
+                            dados enviados à nuvem.</li>
+                        <li><strong> Agricultura Inteligente:</strong> sensores de umidade do solo que controlam
+                            irrigação automaticamente via rede celular.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="httpModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">Protocolo HTTP</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <h5 class="text-success">O que é?</h5>
+                    <p>É um protocolo da camada de aplicação usado para transferir dados na Web. Na IoT, permite que
+                        sensores e
+                        dispositivos se comuniquem com a nuvem via APIs RESTful, enviando dados ou recebendo comandos de
+                        forma compatível com servidores web comuns.
+                    </p>
+
+                    <h5 class="text-success">Como funciona?</h5>
+                    <p>O HTTP utiliza a arquitetura Cliente-Servidor.
+                    <ul>
+                        <li><strong>Modelo de Requisição e Resposta:</strong> O dispositivo IoT (Cliente) inicia uma
+                            conexão, faz uma solicitação (GET, POST, PUT) ao servidor e aguarda uma resposta.</li>
+                        <li><strong>Sem Estado (Stateless):</strong> Cada requisição é independente; o servidor não
+                            guarda informações sobre requisições anteriores, a menos que sejam usados mecanismos extras
+                            (como cookies ou tokens).</i></li>
+                        <li><strong>Sincronismo:</strong> Geralmente, o cliente fica "travado" aguardando a resposta do
+                            servidor, o que pode consumir mais recursos do dispositivo.</i></li>
+                    </ul>
+                    </p>
+
+                    <h5 class="text-success">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> Global, operando sobre a pilha TCP/IP através da internet.</li>
+                        <li><strong>Consumo de energia:</strong> Alto (comparado a protocolos específicos de IoT). O
+                            cabeçalho das mensagens é grande (em texto plano) e a abertura/fechamento de conexões TCP
+                            consome muita bateria.</li>
+                        <li><strong>Taxa de transferência:</strong> Alta. É capaz de carregar grandes volumes de dados,
+                            como imagens, arquivos JSON complexos e atualizações de firmware.</li>
+                        <li><strong>Segurança:</strong> Utiliza HTTPS (com TLS/SSL) para garantir que os dados trafeguem
+                            criptografados.</li>
+                    </ul>
+
+                    <h5 class="text-success">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> compatível com quase todos os servidores e linguagens; fácil de
+                            usar e testar; permite integração simples com certificados e firewalls.</li>
+                        <li><strong>Desvantagens:</strong> cabeçalhos grandes tornam dados pequenos ineficientes; alto
+                            consumo de energia; cada requisição precisa de conexão, aumentando a latência.</li>
+                    </ul>
+
+                    <h5 class="text-success">Aplicações Reais</h5>
+                    <ol>
+                        <li><strong>Gateways IoT:</strong> Dispositivos que recebem dados de sensores locais (via
+                            Bluetooth/Zigbee) e os compilam para enviar um relatório completo via HTTP para um servidor
+                            central.</li>
+                        <li><strong>Câmeras de Segurança Wi-Fi:</strong> Utilizam o protocolo para enviar transmissões
+                            de vídeo ou fotos capturadas por movimento para armazenamento em nuvem.</li>
+                        <li><strong>Atualizações de Software (OTA):</strong> Dispositivos inteligentes (como Smart TVs)
+                            que baixam pacotes de atualização de firmware através de servidores web.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="bleModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header bg-info text-white">
+                    <h5 class="modal-title">Protocolo Bluetooth e BLE</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <h5 class="text-info">O que é?</h5>
+                    <p>Bluetooth: padrão de comunicação sem fio de curto alcance. O Classic atende a conexões contínuas
+                        e streaming pesado, enquanto o BLE
+                        (Bluetooth 4.0) é otimizado para IoT, permitindo que dispositivos funcionem meses ou anos com
+                        uma única bateria pequena (CR2032).
+                    </p>
+
+                    <h5 class="text-info">Como funciona?</h5>
+                    <p>O HTTP utiliza a arquitetura Cliente-Servidor.
+                    <ul>
+                        <li><strong>Bluetooth Classic:</strong> usa arquitetura ponto-a-ponto ou estrela (piconet),
+                            mantendo conexão constante entre mestre <i>(ex.: celular) e escravo (ex.: fone de
+                                ouvido).</i></li>
+                        <li><strong>BLE:</strong> funciona por eventos de conexão ou advertising; o dispositivo fica em
+                            modo de espera, acordando apenas para enviar pequenos pacotes e voltando a dormir.</li>
+                    </ul>
+                    </p>
+
+                    <h5 class="text-info">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> Curto a Médio. Geralmente entre 10 a 100 metros, dependendo de
+                            barreiras e da classe do rádio.</li>
+                        <li><strong>Consumo de energia:</strong> Classico: Alto (consome bateria em horas/dias); BLE:
+                            Extremamente Baixo (consome bateria em meses/anos).</li>
+                        <li><strong>Taxa de transferência:</strong> Classico: Até 3 Mbps (bom para áudio e voz); BLE:
+                            Entre 125 Kbps e 2 Mbps (focado em pequenos estados de sensores).</li>
+                        <li><strong>Frequência:</strong> Opera na faixa livre de 2.4 GHz ISM.</li>
+                    </ul>
+
+                    <h5 class="text-info">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> ubiquidade em smartphones, baixo custo de implementação e
+                            conexão rápida (BLE).</li>
+                        <li><strong>Desvantagens:</strong> curto alcance, possível interferência em 2,4 GHz e BLE não
+                            suporta streaming de áudio ou vídeo de alta qualidade.</li>
+                    </ul>
+
+                    <h5 class="text-info">Aplicações Reais</h5>
+                    <ol>
+                        <li><strong>Saúde e Bem-estar:</strong> Smartwatches e sensores de batimento cardíaco que enviam
+                            dados vitais para o celular via BLE.</li>
+                        <li><strong>Beacons de Proximidade:</strong> Pequenos transmissores em lojas ou museus que
+                            enviam notificações para o celular do usuário quando ele se aproxima de um produto ou obra
+                            de arte.</li>
+                        <li><strong>Periféricos de Computador:</strong> Mouses e teclados sem fio que utilizam o BLE
+                            para economizar energia e garantir que a bateria dure meses.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="zigbeeModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-white">
+                    <h5 class="modal-title">Protocolo Zigbee</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-warning">O que é?</h5>
+                    <p> É um protocolo sem fio de baixo consumo, baseado no IEEE 802.15.4, criado para redes de área
+                        pessoal (PAN)
+                        focadas em controle e monitoramento, concorrendo com Z-Wave e Bluetooth em ambientes internos.
+                    </p>
+
+                    <h5 class="text-warning">Como funciona?</h5>
+                    <p>O grande diferencial do Zigbee é a sua arquitetura em Malha (Mesh).</p>
+                    <ul>
+                        <li><strong>Coordenador:</strong> cria e gerencia a rede e a segurança (apenas um por rede).
+                        </li>
+                        <li><strong>Roteadores:</strong> repetem o sinal e ampliam o alcance.</li>
+                        <li><strong>Dispositivos finais:</strong> sensores ou interruptores que enviam/recebem dados e
+                            economizam energia em modo de espera.</li>
+                    </ul>
+
+                    <h5 class="text-warning">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> Curto a Médio (10 a 100 metros por salto). No entanto, em uma rede
+                            Mesh, o alcance total pode ser vasto, pois cada roteador expande o sinal.</li>
+                        <li><strong>Consumo de Energia:</strong> Muito baixo. Sensores Zigbee podem operar por anos com
+                            baterias pequenas (tipo moeda).</li>
+                        <li><strong>Taxa de Transferência:</strong> Baixa, variando entre 20 kbps e 250 kbps. É ideal
+                            para pequenos pacotes de dados (ligar/desligar, temperatura)</li>
+                        <li><strong>Frequência:</strong> Opera mundialmente na faixa de 2.4 GHz, mas também possui
+                            bandas sub-GHz em regiões específicas.</li>
+                    </ul>
+
+                    <h5 class="text-warning">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> rede auto-regenerativa, alta escalabilidade (até ~65.000
+                            dispositivos) e baixa latência para comandos.</li>
+                        <li><strong>Desvantagens:</strong> pode sofrer interferência em 2,4 GHz, nem sempre há total
+                            interoperabilidade entre marcas e geralmente requer um hub/gateway.</li>
+                    </ul>
+
+                    <h5 class="text-warning">Aplicações Reais</h5>
+                    <ol>
+                        <li>Iluminação Inteligente: Controle de lâmpadas e luminárias.</li>
+                        <li>Sensores de Segurança: Detectores de presença, abertura de portas e fumaça.</li>
+                        <li>Monitoramento Industrial e de Energia: Sensores de consumo e telemetria em redes de
+                            sensores.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="loraModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Protocolo LoRaWAN</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-danger">O que é?</h5>
+                    <p> LoRaWAN (Long Range Wide Area Network) é um protocolo de rede de longa distância e baixa
+                        potência (LPWAN)
+                        projetado para conectar dispositivos IoT à internet sem fio. Ele opera em frequências de rádio
+                        não licenciadas e é ideal para
+                        transmitir pequenas quantidades de dados por distâncias enormes.</p>
+
+                    <h5 class="text-danger">Como funciona?</h5>
+                    <p> O LoRaWAN utiliza uma arquitetura de Estrela de Estrelas (Star of Stars).</p>
+                    <ul>
+                        <li><strong>End Nodes:</strong> sensores que enviam dados por rádio.</li>
+                        <li><strong>Gateways:</strong> recebem os sinais e enviam ao servidor via IP.</li>
+                        <li><strong>Network Server:</strong> gerencia a rede e a segurança.</li>
+                        <li><strong>Application Server:</strong> onde os dados são visualizados pelo usuário.</li>
+                    </ul>
+
+                    <h5 class="text-danger">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> Em áreas urbanas, atinge de 2 a 5 km; em áreas rurais ou com linha
+                            de visada, pode ultrapassar 15 km.</li>
+                        <li><strong>Consumo de Energia:</strong> Extremamente baixo. Dispositivos podem durar até 10
+                            anos com uma única bateria, pois permanecem em "deep sleep" a maior parte do tempo.</li>
+                        <li><strong>Taxa de Transferência:</strong> Muito baixa (0,3 kbps a 50 kbps). O foco é o envio
+                            de poucos bytes por vez (ex: nível de um tanque, GPS, umidade).</li>
+                        <li><strong>Frequência:</strong> Opera em bandas não licenciadas (Sub-GHz). No Brasil, a
+                            frequência utilizada é a 915 MHz (AU915).</li>
+                    </ul>
+
+                    <h5 class="text-danger">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> grande alcance e penetração de sinal, baixo custo de
+                            infraestrutura e criptografia AES-128 nativa.</li>
+                        <li><strong>Desvantagens:</strong> largura de banda muito baixa, maior latência e limitações de
+                            transmissão (duty cycle).</li>
+                    </ul>
+
+                    <h5 class="text-danger">Aplicações Reais</h5>
+                    <ol>
+                        <li><strong>Cidades Inteligentes:</strong> Monitoramento de bueiros, iluminação pública e
+                            lixeiras.</li>
+                        <li><strong>Agricultura Inteligente:</strong> Sensores de umidade do solo e rastreamento de gado
+                            em fazendas vastas.</li>
+                        <li><strong>Logística:</strong> Rastreamento de containers e ativos em portos e grandes
+                            armazéns.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="nbiotModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-secondary text-white">
+                    <h5 class="modal-title">Protocolo NB-IoT e LTE-M</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h5 class="text-secondary">O que é?</h5>
+                    <p>O NB-IoT (Narrowband IoT) e o LTE-M (Long Term Evolution for Machines) são tecnologias de rede de
+                        longa distância e baixa potência (LPWAN) que utilizam a infraestrutura celular (4G/5G)
+                        existente. São projetadas para conectar dispositivos que precisam de alta segurança, cobertura
+                        profunda e baixo consumo de bateria.</p>
+
+                    <h5 class="text-secondary">Como funciona?</h5>
+                    <p>Ambos utilizam uma arquitetura de Estrela conectada diretamente às torres de celular das
+                        operadoras de telefonia.</p>
+                    <ul>
+                        <li><strong>Dispositivos (End Nodes):</strong> Sensores ou rastreadores equipados com um SIM
+                            Card.</li>
+                        <li><strong>eNodeB (Torre de Celular):</strong> Antenas das operadoras que recebem o sinal.</li>
+                        <li><strong>Core Network:</strong> O núcleo da rede celular que gerencia a autenticação e o
+                            tráfego de dados.</li>
+                        <li><strong>Aplicação Cloud:</strong> Onde os dados são processados e armazenados para o usuário
+                            final.</li>
+                    </ul>
+
+                    <h5 class="text-secondary">Características Técnicas</h5>
+                    <ul>
+                        <li><strong>Alcance:</strong> Global, dependendo da cobertura da operadora. Possuem excelente
+                            penetração em ambientes internos e subsolos.</li>
+                        <li><strong>Consumo de Energia:</strong> Baixo a muito baixo. O NB-IoT é otimizado para sensores
+                            estáticos (bateria > 10 anos), enquanto o LTE-M é mais eficiente para dispositivos em
+                            movimento.</li>
+                        <li><strong>Taxa de Transferência:</strong> NB-IoT foca em dados mínimos (~26 kbps). LTE-M
+                            oferece taxas maiores (~1 Mbps) e suporta voz (VoLTE).</li>
+                        <li><strong>Frequência:</strong> Operam em bandas licenciadas de telefonia celular, garantindo
+                            comunicação sem interferências de outras redes sem fio.</li>
+                    </ul>
+
+                    <h5 class="text-secondary">Vantagens e Desvantagens</h5>
+                    <ul>
+                        <li><strong>Vantagens:</strong> Segurança de nível bancário (SIM Card), infraestrutura de
+                            operadoras já pronta e alta confiabilidade de sinal.</li>
+                        <li><strong>Desvantagens:</strong> Necessidade de plano de dados mensal (custo recorrente) e
+                            dependência total da cobertura de sinal das operadoras de celular.</li>
+                    </ul>
+
+                    <h5 class="text-secondary">Aplicações Reais</h5>
+                    <ol>
+                        <li><strong>Medição Inteligente:</strong> Hidrômetros e medidores de gás instalados em locais de
+                            difícil alcance (como bueiros ou armários metálicos).</li>
+                        <li><strong>Rastreamento de Ativos:</strong> Monitoramento de cargas e contêineres em tempo real
+                            durante o transporte rodoviário ou ferroviário.</li>
+                        <li><strong>Saúde Conectada:</strong> Dispositivos vestíveis para idosos com botões de pânico e
+                            monitoramento cardíaco que funcionam em qualquer lugar com sinal celular.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">Desenvolvido por <strong>Ana Sarah & Camilly</strong></p>
+        <small>Data: 02 de Março de 2026 | Disciplina de Redes/IoT</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
