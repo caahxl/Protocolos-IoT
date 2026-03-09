@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referências - Protocolos IoT</title>
+
+    <link rel="icon" href="Imagens/icons8-literature-48.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .home {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .home:hover {
+            color: #ffc107;
+        }
+
+        .card {
+            transition: 0.3s;
+            border: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+        }
+
+        .ref-title {
+            color: #0d6efd;
+            font-weight: bold;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .ref-title i {
+            margin-right: 10px;
+        }
+
+        .ref-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+
+        .ref-list li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #555;
+        }
+
+        .source-name {
+            font-weight: bold;
+            color: #212529;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="bg-dark text-white text-center p-3">
+        <h1 class="display-5">Protocolos IoT - Ana Sarah & Camilly</h1>
+    </header>
+
+    <nav class="bg-primary sticky-top shadow">
+        <div class="container py-3 text-center">
+            <a href="home.html" class="home">Home</a>
+            <a href="index.html" class="home">Protocolos</a>
+            <a href="referencias.html" class="home">Referências</a>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <section class="text-center mb-5">
+            <p class="lead mx-auto" style="max-width: 800px">
+                Fontes bibliográficas e documentações técnicas consultadas para fundamentar a pesquisa sobre conectividade e Internet das Coisas.
+            </p>
+        </section>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title"><i class="bi bi-broadcast"></i> MQTT</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">Alura:</span> O que é MQTT e como funciona?</li>
+                            <li><span class="source-name">Embarcados:</span> Referência técnica de engenharia.</li>
+                            <li><span class="source-name">Tecnoblog:</span> Guia sobre padrão de comunicação.</li>
+                            <li><span class="source-name">UFRJ:</span> Material acadêmico sobre IoT.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title text-success"><i class="bi bi-globe text-success"></i> HTTP (IoT)</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">Alura:</span> Entenda o protocolo HTTP.</li>
+                            <li><span class="source-name">Mundo da Elétrica:</span> APIs REST em hardware.</li>
+                            <li><span class="source-name">MDN Docs:</span> Estrutura técnica global.</li>
+                            <li><span class="source-name">HostGator:</span> Blog sobre infraestrutura de redes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title text-info"><i class="bi bi-bluetooth text-info"></i> Bluetooth e BLE</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">Alura:</span> Diferenças Bluetooth Classic e BLE.</li>
+                            <li><span class="source-name">Embarcados:</span> Conceitos básicos de hardware.</li>
+                            <li><span class="source-name">Bluetooth SIG:</span> Documentação oficial.</li>
+                            <li><span class="source-name">Canaltech:</span> Evolução das versões 4.0 a 5.4.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title text-warning"><i class="bi bi-diagram-3 text-warning"></i> Zigbee</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">Alura:</span> Zigbee e automação residencial.</li>
+                            <li><span class="source-name">Embarcados:</span> Pilha técnica IEEE 802.15.4.</li>
+                            <li><span class="source-name">Tecnoblog:</span> Guias de compatibilidade.</li>
+                            <li><span class="source-name">IEEE Xplore:</span> Comunicação de baixa potência.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title text-danger"><i class="bi bi-reception-4 text-danger"></i> LoRaWAN</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">American Tower:</span> Manuais de redes no Brasil.</li>
+                            <li><span class="source-name">Embarcados:</span> Foco em rádio e modulação.</li>
+                            <li><span class="source-name">Alura:</span> Protocolos LPWAN e revolução LoRa.</li>
+                            <li><span class="source-name">Anatel:</span> Regulamentação frequência 915 MHz.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow h-100 p-4">
+                    <div class="card-body">
+                        <div class="ref-title text-secondary"><i class="bi bi-sim text-secondary"></i> NB-IoT  e LTE-M</div>
+                        <ul class="ref-list">
+                            <li><span class="source-name">Teleco:</span> Portal referência em telecomunicações.</li>
+                            <li><span class="source-name">Vivo/Claro/TIM:</span> Portfólios técnicos IoT.</li>
+                            <li><span class="source-name">Embarcados:</span> Comparativo de baixa potência.</li>
+                            <li><span class="source-name">Alura:</span> Evolução das redes celulares IoT.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">Desenvolvido por <strong>Ana Sarah & Camilly</strong></p>
+        <small>Data: 02 de Março de 2026 | Disciplina de Redes/IoT</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
