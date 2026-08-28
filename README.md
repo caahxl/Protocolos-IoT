@@ -14,10 +14,12 @@ Desenvolver um site para apresentar informações sobre protocolos IoT de forma 
 O site apresenta diferentes protocolos de comunicação IoT, destacando suas principais características e aplicações.
 
 ### 🌐 Protocolos apresentados
-- 📡 MQTT
-- 🌍 HTTP
-- 🔄 CoAP
-- 📶 Outros protocolos utilizados em IoT
+- 📡 **MQTT** - Protocolo baseado em publicação/assinatura, ideal para redes instáveis.
+- 🌐 **HTTP (IoT)** - Utilizado em APIs e dashboards de monitoramento IoT.
+- 📶 **Bluetooth e BLE** - Focado no baixo consumo de energia para dispositivos próximos.
+- 🔗 **Zigbee** - Rede em malha utilizada em automação residencial e predial.
+- 📊 **LoRaWAN** - Comunicação de longa distância com baixo consumo de energia.
+- 📱 **NB-IoT e LTE-M** - Utilizam redes celulares para conectar dispositivos IoT.
 
 ### Durante o desenvolvimento do projeto, pude:
 
